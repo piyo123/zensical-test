@@ -11,7 +11,8 @@ site_url = "https://piyo123.github.io/zensical-test/"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-    { "00. Overview" = "index.md" },
+    { "Home" = "index.md" },
+    { "00. Overview" = "overview.md" },
     { "01. Getting Started" = [
         "getting-started/index.md",
         "getting-started/environment.md",
