@@ -20,7 +20,7 @@ nav = [
     { "02. AI Agent Basics" = [
         "agent-basics/index.md",
         "agent-basics/architecture.md",
-        { "Tool Calling" = [
+        { "02-2. Tool Calling" = [
             "agent-basics/tool-calling/index.md",
             "agent-basics/tool-calling/sequence.md",
         ] },
