@@ -8,7 +8,23 @@
 
 長い README.md を複数の Markdown に分け、HTML を直接管理せずに、階層構造を持つ技術ドキュメントサイトとして GitHub Pages に公開する。README.md はリポジトリの概要とドキュメントへの入口とし、詳細な内容は `docs/` を唯一の原本（Single Source of Truth）として管理する。
 
-Zensical は Material for MkDocs の開発チームによる静的サイトジェネレーター（Static Site Generator）。現時点で Material for MkDocs はメンテナンスモードにあり、終了予定日は 2027-05-05。新規構築にはその後継である Zensical を利用する。
+Zensical は Material for MkDocs の開発チームによる静的サイトジェネレーター（Static Site Generator）。現時点で Material for MkDocs はメンテナンスモードにあり、終了予定日は 2027-05-05。新規構築にはその後継である Zensical を利用する。  
+
+今回使用したのは Version: 0.1.7 である。
+
+```bash
+(.venv-docs) PS C:\zensical-test> python -m pip show zensical
+Name: zensical
+Version: 0.1.7
+Summary: A modern static site generator built by the creators of Material for MkDocs
+Home-page: https://github.com/zensical/zensical
+Author:
+Author-email: Zensical <contributors@zensical.org>
+License-Expression: MIT
+Location: C:\KazumaPublic\zensical-test\.venv-docs\Lib\site-packages
+Requires: click, jinja2, markdown, pathspec, pygments, pymdown-extensions, pyyaml, tomli, zensical-ui
+Required-by:
+```
 
 ### 00-2. 全体構成
 
