@@ -46,11 +46,7 @@ flowchart LR
 - GitHub Free では公開リポジトリが必要。プライベートリポジトリでの利用は契約プランによる。
 - GitHub Pages の公開範囲は元リポジトリの非公開設定と必ずしも同じではない。API キー、認証情報、内部ログなどを公開しない。
 
-### 01-2. テスト用 Markdown の取得
-
-[Codex_Work](https://github.com/piyo123/Codex_Work) の Web 画面で **Code → Download ZIP** を選択して解凍し、`zensical-test/docs/` を新しいリポジトリのルート配下にコピーする。GitHub の標準 ZIP ダウンロードはリポジトリ全体が対象。
-
-### 01-3. 仮想環境とインストール
+### 01-2. 仮想環境とインストール
 
 アプリケーション本体の Python 環境とは分離する。
 
@@ -61,7 +57,7 @@ python -m pip install zensical
 python -m pip show zensical
 ```
 
-### 01-4. プロジェクトの初期化
+### 01-3. プロジェクトの初期化
 
 新しいリポジトリのルートで実行する。
 
@@ -197,12 +193,30 @@ features = [
 
 ### 02-4. Home と Overview の分離
 
-ルートの `docs/index.md` はホームページとして認識される。その名称を `00. Overview` とすると、他のページのパンくずにもサイトのホームとして `00. Overview` が表示されるため、01 が 00 の配下にあるように見える。
+Zensicalでは、`docs/index.md` がサイト全体のホームページとして扱われ、パンくずリストの起点となる。
 
-- `docs/index.md`：Home（サイト全体の入口）
-- `docs/overview.md`：00. Overview（第0章）
+このファイルを `00. Overview` として使用すると、`00. Overview`、`01. Getting Started`、`02. AI Agent Basics` が同じ階層にあるにもかかわらず、他の章が `00. Overview` の配下にあるように表示されてしまう。
 
-これにより、01-2 のページは `Home > 01. Getting Started` の下に本文タイトル `01-2. 基本操作` が表示される。
+**変更前のパンくずリスト**
+
+```text
+00. Overview > 01. Getting Started
+```
+
+そこで、サイト全体のホームページと第0章の概要ページを別々のMarkdownファイルとして管理する。
+
+| ファイル | 役割 |
+| --- | --- |
+| `docs/index.md` | Home：サイト全体の入口 |
+| `docs/overview.md` | 00. Overview：ドキュメントの概要 |
+
+**変更後のパンくずリスト**
+
+```text
+Home > 01. Getting Started
+```
+
+これにより、ナビゲーションの階層構造とパンくずリストの意味が一致し、ドキュメント全体における現在の位置を正しく把握できる。
 
 ### 02-5. 見出し・リンク名の統一
 
