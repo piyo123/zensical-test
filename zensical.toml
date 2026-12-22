@@ -11,14 +11,6 @@ site_url = "https://piyo123.github.io/<repository-name>/"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
-]
-
-# extra_css = ["stylesheets/extra.css"]
-# extra_javascript = ["javascripts/extra.js"]
-
-nav = [
     { "00. Overview" = "index.md" },
     { "01. Getting Started" = [
         "getting-started/index.md",
@@ -35,6 +27,9 @@ nav = [
     ] },
     { "03. References" = "references.md" },
 ]
+
+# extra_css = ["stylesheets/extra.css"]
+# extra_javascript = ["javascripts/extra.js"]
 
 [project.theme]
 # variant = "classic"
