@@ -27,6 +27,7 @@ nav = [
         ] },
     ] },
     { "03. References" = "references.md" },
+    { "99. Zensical 導入ガイド" = "Zensical-GitHub-Pages-Setup.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
