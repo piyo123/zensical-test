@@ -75,6 +75,7 @@ features = [
 # [project.theme.font]
 # text = "Inter"
 # code = "Jetbrains Mono"
+code = "Consolas"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
