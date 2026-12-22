@@ -1,4 +1,4 @@
-# 02-2. ツール呼び出し
+# 02-2. Tool Calling
 
 ## ツールの役割
 
@@ -23,4 +23,4 @@ def get_stock(product_id: str) -> int:
 
 ## 関連ページ
 
-[実行フロー](sequence.md)
+[02-2-1. 実行フロー](sequence.md)

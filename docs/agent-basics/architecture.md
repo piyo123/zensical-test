@@ -24,4 +24,4 @@ flowchart LR
 
 ## 関連ページ
 
-[ツール呼び出し](tool-calling/index.md)
+[02-2. Tool Calling](tool-calling/index.md)

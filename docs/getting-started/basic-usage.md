@@ -22,4 +22,4 @@ HTML、CSS、JavaScriptなどがビルド出力に含まれます。
 
 ## 次のステップ
 
-[AI Agent Basics](../agent-basics/index.md)へ進みます。
+[02. AI Agent Basics](../agent-basics/index.md)へ進みます。

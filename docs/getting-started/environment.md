@@ -27,4 +27,4 @@ python -m pip show zensical
 
 ## 次のステップ
 
-[基本操作](basic-usage.md)へ進みます。
+[01-2. 基本操作](basic-usage.md)へ進みます。
